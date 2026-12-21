@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>عند عزيز - Supérette de quartier</title>
+  <link rel="icon" href="images/logo.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <img src="images/logo.jpg" alt="Logo de la supérette">
+      <span lang="ar">عند عزيز</span>
+    </a>
+    <button id="menu-button" type="button" aria-expanded="false" aria-controls="menu">☰ Menu</button>
+    <nav id="menu" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html" aria-current="page">Accueil <span lang="ar">الدار</span></a></li>
+        <li><a href="products.html">Produits <span lang="ar">السلعة</span></a></li>
+        <li><a href="contact.html">Contact <span lang="ar">اتصل بينا</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero: the photo is the CSS background (decorative) -->
+    <section class="hero">
+      <div class="hero-card">
+        <h1 lang="ar" dir="rtl">عند عزيز تلقى الضحكة و الافاريات</h1>
+        <p lang="ar" dir="rtl" class="hero-sub">جيب القفة و هات فلوسك راهي السلعة جات</p>
+        <p>Apportez votre couffin et vos dinars : la marchandise est arrivée !</p>
+        <a class="button" href="contact.html">Rendez-nous visite</a>
+      </div>
+    </section>
+
+    <section class="content">
+      <h2>Bienvenue chez عند عزيز</h2>
+      <p id="open-status" class="open-status"></p>
+      <p>Votre supérette au centre ville : les produits de tous les jours aux bons prix. Appelez-nous pour commander, on prépare votre couffin.</p>
+      <p lang="ar" dir="rtl">كل ما يلزم الدار من سباغيتي، شاي، هريسة وغيرها، وتنجم تعيط وتطلب من الدار.</p>
+      <p>
+        <a class="button" href="products.html">Voir nos produits</a>
+        <a class="button" href="tel:+21657468301">Appeler pour commander</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Centre ville | <a href="tel:+21657468301">+216 57 468 301</a></p>
+    <p>Suivez-nous :
+      <a href="https://www.instagram.com/superetteazeiz">Instagram @superetteazeiz</a> |
+      <a href="https://www.tiktok.com/@superetteazeiz">TikTok @superetteazeiz</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

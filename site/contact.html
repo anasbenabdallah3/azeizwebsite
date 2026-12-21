@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact - عند عزيز</title>
+  <link rel="icon" href="images/logo.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <img src="images/logo.jpg" alt="Logo de la supérette">
+      <span lang="ar">عند عزيز</span>
+    </a>
+    <button id="menu-button" type="button" aria-expanded="false" aria-controls="menu">☰ Menu</button>
+    <nav id="menu" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil <span lang="ar">الدار</span></a></li>
+        <li><a href="products.html">Produits <span lang="ar">السلعة</span></a></li>
+        <li><a href="contact.html" aria-current="page">Contact <span lang="ar">اتصل بينا</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="content">
+    <h1>Contactez-nous <span lang="ar">اتصل بينا</span></h1>
+    <p id="open-status" class="open-status"></p>
+
+    <div class="columns">
+      <section>
+        <h2>Venez ou appelez</h2>
+        <address>
+          Adresse : Centre ville<br>
+          Téléphone : <a href="tel:+21657468301">+216 57 468 301</a>
+        </address>
+        <h2>Horaires d’ouverture</h2>
+        <table>
+          <tr><th scope="row">Du lundi au samedi</th><td>8h - 22h</td></tr>
+          <tr><th scope="row">Dimanche</th><td>8h - 13h</td></tr>
+        </table>
+      </section>
+
+      <section>
+        <h2>Recevez nos promotions et événements</h2>
+        <!-- novalidate: our own JavaScript shows the messages -->
+        <form id="contact-form" novalidate>
+          <p>
+            <label for="name">Nom <span lang="ar">الاسم</span></label>
+            <input id="name" type="text">
+            <span id="name-error" class="error"></span>
+          </p>
+          <p>
+            <label for="email">E-mail <span lang="ar">الايميل</span></label>
+            <input id="email" type="email">
+            <span id="email-error" class="error"></span>
+          </p>
+          <p>
+            <label for="message">Message <span lang="ar">الرسالة</span></label>
+            <textarea id="message" rows="5"></textarea>
+            <span id="message-error" class="error"></span>
+          </p>
+          <button class="button" type="submit">S’abonner</button>
+          <p id="form-success" class="success" role="status" hidden></p>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Centre ville | <a href="tel:+21657468301">+216 57 468 301</a></p>
+    <p>Suivez-nous :
+      <a href="https://www.instagram.com/superetteazeiz">Instagram @superetteazeiz</a> |
+      <a href="https://www.tiktok.com/@superetteazeiz">TikTok @superetteazeiz</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

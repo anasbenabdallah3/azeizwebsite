@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Produits - عند عزيز</title>
+  <link rel="icon" href="images/logo.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <img src="images/logo.jpg" alt="Logo de la supérette">
+      <span lang="ar">عند عزيز</span>
+    </a>
+    <button id="menu-button" type="button" aria-expanded="false" aria-controls="menu">☰ Menu</button>
+    <nav id="menu" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil <span lang="ar">الدار</span></a></li>
+        <li><a href="products.html" aria-current="page">Produits <span lang="ar">السلعة</span></a></li>
+        <li><a href="contact.html">Contact <span lang="ar">اتصل بينا</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="content">
+    <h1>Nos produits <span lang="ar">السلعة</span></h1>
+
+    <label for="search">Rechercher un produit / ابحث</label>
+    <input id="search" type="search" placeholder="spaghetti, harissa...">
+    <p id="no-results" class="error" hidden>Aucun produit trouvé. Essayez un autre mot.</p>
+
+    <!-- Each product is an article (a self-contained card). Prices are in millimes. -->
+    <section class="products">
+      <article class="product">
+        <img src="images/spaghetti.jpg" alt="Trois paquets de spaghetti L’Épi d’Or 500 g">
+        <h2 lang="ar" dir="rtl">سباغيتي 500 غ</h2>
+        <p class="fr-name">Spaghetti L’Épi d’Or 500 g</p>
+        <p class="price">0.495 dt</p>
+        <button type="button" class="add-button" data-name="Spaghetti L’Épi d’Or 500 g" data-price="495">Ajouter au panier</button>
+      </article>
+
+      <article class="product">
+        <img src="images/candyup.jpg" alt="Bouteilles de boisson lactée Candy’Up chocolat, fraise et banane">
+        <h2 lang="ar" dir="rtl">كاندي اب 0.5 ل</h2>
+        <p class="fr-name">Candy’Up Candia 0,5 L</p>
+        <p class="price">1.000 dt</p>
+        <button type="button" class="add-button" data-name="Candy’Up Candia 0,5 L" data-price="1000">Ajouter au panier</button>
+      </article>
+
+      <article class="product">
+        <img src="images/the-vert.jpg" alt="Sachet de thé vert avec une tasse de thé et de la menthe">
+        <h2 lang="ar" dir="rtl">تاي اخضر 100 غ</h2>
+        <p class="fr-name">Thé vert 100 g</p>
+        <p class="price">0.495 dt</p>
+        <button type="button" class="add-button" data-name="Thé vert 100 g" data-price="495">Ajouter au panier</button>
+      </article>
+
+      <article class="product">
+        <img src="images/harissa.jpg" alt="Boîte de harissa du Cap Bon Zgolli">
+        <h2 lang="ar" dir="rtl">هريسة الوطن القبلي زقلي 135 غ</h2>
+        <p class="fr-name">Harissa Cap Bon Zgolli 135 g</p>
+        <p class="price">0.800 dt</p>
+        <button type="button" class="add-button" data-name="Harissa Cap Bon Zgolli 135 g" data-price="800">Ajouter au panier</button>
+      </article>
+    </section>
+
+    <section id="panier" class="panier">
+      <h2>Mon panier <span lang="ar">القفة</span></h2>
+      <p id="panier-empty">Votre panier est vide. Ajoutez un produit ci-dessus.</p>
+      <ul id="panier-list"></ul>
+      <p>Total : <strong id="panier-total">0.000 dt</strong></p>
+      <a class="button" href="tel:+21657468301">Appeler pour commander</a>
+      <button id="clear-button" class="button" type="button">Vider le panier</button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Centre ville | <a href="tel:+21657468301">+216 57 468 301</a></p>
+    <p>Suivez-nous :
+      <a href="https://www.instagram.com/superetteazeiz">Instagram @superetteazeiz</a> |
+      <a href="https://www.tiktok.com/@superetteazeiz">TikTok @superetteazeiz</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
